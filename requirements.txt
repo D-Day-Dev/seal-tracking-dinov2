@@ -1,0 +1,14 @@
+# Tested with Python 3.10 and the versions below.
+# On macOS with conda, prefer environment.yml: pip's torch and conda's numpy
+# can load two copies of OpenMP and crash on import.
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+scikit-learn>=1.3
+pillow>=10.0
+ipykernel
+
+# Only for notebook 05 (FeatUp). Install the patched copy after the above:
+#   pip install --no-build-isolation ./third_party/FeatUp
